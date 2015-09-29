@@ -14,7 +14,7 @@ We meet approximately every two weeks at 3:00 PM - 4:00 PM Eastern US time (8:00
 | 6/1 - 6/4 | [MPI Forum](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-06-01) - [WG Meeting](http://meetings.mpi-forum.org/Meeting_details.php)  | 6/9 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-06-09) | 6/23 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-06-23) | | |
 | 7/7 |  | 7/21 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-07-21) | | | | |
 | 8/4 |  | 8/18 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-08-18) | | | | |
-| 9/1 | [[Teleconf|2015-09-01]] | 9/15 | [[Teleconf|2015-09-15]] | 9/24-9/26 | [[MPI Forum|2015-09-24]] - [WG Meeting](http://meetings.mpi-forum.org/Meeting_details.php) | 9/29 | [[Teleconf|2015-09-29]] |
+| 9/1 |  | 9/15 | [[Teleconf|2015-09-15]] | 9/24-9/26 | [[MPI Forum|2015-09-24]] - [WG Meeting](http://meetings.mpi-forum.org/Meeting_details.php) | 9/29 | [[Teleconf|2015-09-29]] |
 | 10/13 | [[Teleconf|2015-10-13]] | 10/27 | [[Teleconf|2015-10-27]] | | | | |
 | 11/10 | [[Teleconf|2015-11-10]] | 11/24 | [[Teleconf|2015-11-24]] | | | | |
 | 12/7 - 12/10 | [[MPI Forum|2015-12-07]] - [WG Meeting](http://meetings.mpi-forum.org/Meeting_details.php) | 12/22 | [[Teleconf|2015-12-22]] | | | | |
