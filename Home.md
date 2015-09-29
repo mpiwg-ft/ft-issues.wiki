@@ -18,3 +18,10 @@ We meet approximately every two weeks at 3:00 PM - 4:00 PM Eastern US time (8:00
 | 10/13 | [[Teleconf|2015-10-13]] | 10/27 | [[Teleconf|2015-10-27]] | | | | |
 | 11/10 | [[Teleconf|2015-11-10]] | 11/24 | [[Teleconf|2015-11-24]] | | | | |
 | 12/7 - 12/10 | [[MPI Forum|2015-12-07]] - [WG Meeting](http://meetings.mpi-forum.org/Meeting_details.php) | 12/22 | [[Teleconf|2015-12-22]] | | | | |
+
+## Proposals Under Consideration
+
+* Ticket [323](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/323), [325](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/325), [326](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/326): [User Level Failure Mitigation](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/User_Level_Failure_Mitigation)
+  * [Examples](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/User_Level_Failure_Mitigation_examples)
+* Ticket [324](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/324) & [477](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/477): Clarify the scope of abort for `MPI_ERRORS_ARE_FATAL`
+* Ticket [472](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/472): Clarify behavior of multiple error handlers in a single call
