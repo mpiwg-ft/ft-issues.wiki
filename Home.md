@@ -6,18 +6,18 @@ We meet approximately every two weeks at 3:00 PM - 4:00 PM Eastern US time (8:00
 
 | Date | Link | Date | Link | Date | Link | Date | Link |
 |------|------|------|------|------|------|------|------|
-| 1/6 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/2015-01-06) | 1/20 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-01-20) | | | | |
-| 2/3 | [Telecon](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-02-03) | 2/17 |  | | | | |
-| 3/2 - 3/5 | [MPI Forum](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-03-05) - [WG Meeting](http://meetings.mpi-forum.org/Meeting_details.php) | 3/17 |  | 3/31 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-03-31) | | |
-| 4/14 |  | 4/28 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-04-28) | | | | |
-| 5/12 |  | 5/26 | | | | | |
-| 6/1 - 6/4 | [MPI Forum](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-06-01) - [WG Meeting](http://meetings.mpi-forum.org/Meeting_details.php)  | 6/9 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-06-09) | 6/23 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-06-23) | | |
-| 7/7 |  | 7/21 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-07-21) | | | | |
-| 8/4 |  | 8/18 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-08-18) | | | | |
-| 9/1 |  | 9/15 | [[Teleconf|2015-09-15]] | 9/24-9/26 | [[MPI Forum|2015-09-24]] - [WG Meeting](http://meetings.mpi-forum.org/Meeting_details.php) | 9/29 | [[Teleconf|2015-09-29]] |
-| 10/13 | [[Teleconf|2015-10-13]] | 10/27 | [[Teleconf|2015-10-27]] | | | | |
-| 11/10 | [[Teleconf|2015-11-10]] | 11/24 | [[Teleconf|2015-11-24]] | | | | |
 | 12/7 - 12/10 | [[MPI Forum|2015-12-07]] - [WG Meeting](http://meetings.mpi-forum.org/Meeting_details.php) | 12/22 | [[Teleconf|2015-12-22]] | | | | |
+| 11/10 | [[Teleconf|2015-11-10]] | 11/24 | [[Teleconf|2015-11-24]] | | | | |
+| 10/13 | [[Teleconf|2015-10-13]] | 10/27 | [[Teleconf|2015-10-27]] | | | | |
+| 9/1 |  | 9/15 | [[Teleconf|2015-09-15]] | 9/24-9/26 | [[MPI Forum|2015-09-24]] - [WG Meeting](http://meetings.mpi-forum.org/Meeting_details.php) | 9/29 | [[Teleconf|2015-09-29]] |
+| 8/4 |  | 8/18 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-08-18) | | | | |
+| 7/7 |  | 7/21 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-07-21) | | | | |
+| 6/1 - 6/4 | [MPI Forum](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-06-01) - [WG Meeting](http://meetings.mpi-forum.org/Meeting_details.php)  | 6/9 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-06-09) | 6/23 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-06-23) | | |
+| 5/12 |  | 5/26 | | | | | |
+| 4/14 |  | 4/28 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-04-28) | | | | |
+| 3/2 - 3/5 | [MPI Forum](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-03-05) - [WG Meeting](http://meetings.mpi-forum.org/Meeting_details.php) | 3/17 |  | 3/31 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-03-31) | | |
+| 2/3 | [Telecon](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-02-03) | 2/17 |  | | | | |
+| 1/6 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/2015-01-06) | 1/20 | [Teleconf](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/ftwg2015-01-20) | | | | |
 
 ## Proposals Under Consideration
 
