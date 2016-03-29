@@ -25,7 +25,8 @@ We meet approximately every two weeks at 3:00 PM - 4:00 PM Eastern US time (8:00
 
 ## Proposals Under Consideration
 
-* Ticket [323](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/323), [325](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/325), [326](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/326): [User Level Failure Mitigation](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/User_Level_Failure_Mitigation)
+* Ticket [20](https://github.com/mpi-forum/mpi-issues/issues/20), [21](https://github.com/mpi-forum/mpi-issues/issues/21), [22](https://github.com/mpi-forum/mpi-issues/issues/22): [User Level Failure Mitigation](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/User_Level_Failure_Mitigation)
   * [Examples](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/User_Level_Failure_Mitigation_examples)
-* Ticket [324](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/324) & [477](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/477): Clarify the scope of abort for `MPI_ERRORS_ARE_FATAL`
-* Ticket [472](https://svn.mpi-forum.org/trac/mpi-forum-web/ticket/472): Clarify behavior of multiple error handlers in a single call
+* Ticket [1](https://github.com/mpi-forum/mpi-issues/issues/1) & [3](https://github.com/mpi-forum/mpi-issues/issues/3): Clarify the scope of abort for `MPI_ERRORS_ARE_FATAL`
+* Ticket [28](https://github.com/mpi-forum/mpi-issues/issues/28): Add Catastrophic and Noncatastrophic Error Codes
+* Reworking error handlers
