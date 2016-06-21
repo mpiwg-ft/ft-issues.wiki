@@ -7,6 +7,7 @@ We meet approximately every two weeks at 3:00 PM - 4:00 PM Eastern US time (8:00
 * 3/15 - [Slides](https://github.com/mpiwg-ft/ft-issues/blob/master/slides/2016-03-15-concall.pptx?raw=true)
 * 4/26 - [Notes](2016-04-26)
 * 6/8 - [Face To Face](2016-06-08)
+* 6/21 - [Notes](2016-06-21)
 
 ## 2015 Telecon Schedule
 
