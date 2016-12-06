@@ -10,6 +10,7 @@ We meet approximately every two weeks at 3:00 PM - 4:00 PM Eastern US time (8:00
 * 6/21 - [Notes](2016-06-21)
 * 8/2 - [Notes](2016-08-02)
 * 10/25 - [Notes](2016-10-25)
+* 12/6 - [Face To Face](2016-12-06)
 
 ## 2015 Telecon Schedule
 
