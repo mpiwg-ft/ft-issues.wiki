@@ -2,6 +2,11 @@
 
 We meet every two weeks on Wednesday at 3:00 PM - 4:00 PM Eastern US time (8:00 PM - 9:00 PM GMT). Call-in details are sent to the working group mailing list. To subscribe to the mailing list, visit this site: http://lists.mpi-forum.org/mailman/listinfo.cgi/mpiwg-ft.
 
+## 2017 Telecon Notes
+
+* 3/14 - [Notes](2017-03-14)
+* 4/26 - [Notes](2017-04-26)
+
 ## 2016 Telecon Notes
 
 * 3/15 - [Slides](https://github.com/mpiwg-ft/ft-issues/blob/master/slides/2016-03-15-concall.pptx?raw=true)
