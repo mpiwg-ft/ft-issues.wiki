@@ -4,24 +4,25 @@ We meet every two weeks on Wednesday at 3:00 PM - 4:00 PM Eastern US time (8:00 
 
 ## 2017 Telecon Notes
 
-* 3/14 - [Notes](2017-03-14)
-* 4/26 - [Notes](2017-04-26)
-* 5/10 - [Notes](2017-05-10)
-* 6/21 - [Notes](2017-06-21)
-* 7/5  - [Notes](2017-07-05)
+* 9/20 - [Face to Face](2017-09-20)
+* 9/13 - [Notes](2017-09-13)
 * 8/2  - [Notes](2017-08-02)
-* 9/13  - [Notes](2017-09-13)
+* 7/5  - [Notes](2017-07-05)
+* 6/21 - [Notes](2017-06-21)
+* 5/10 - [Notes](2017-05-10)
+* 4/26 - [Notes](2017-04-26)
+* 3/14 - [Notes](2017-03-14)
 
 ## 2016 Telecon Notes
 
-* 3/15 - [Slides](https://github.com/mpiwg-ft/ft-issues/blob/master/slides/2016-03-15-concall.pptx?raw=true)
-* 4/26 - [Notes](2016-04-26)
-* 6/8 - [Face To Face](2016-06-08)
-* 6/21 - [Notes](2016-06-21)
-* 8/2 - [Notes](2016-08-02)
-* 10/25 - [Notes](2016-10-25)
-* 12/6 - [Face To Face](2016-12-06)
 * 12/20 - [Notes](2016-12-20)
+* 12/6 - [Face To Face](2016-12-06)
+* 10/25 - [Notes](2016-10-25)
+* 8/2 - [Notes](2016-08-02)
+* 6/21 - [Notes](2016-06-21)
+* 6/8 - [Face To Face](2016-06-08)
+* 4/26 - [Notes](2016-04-26)
+* 3/15 - [Slides](https://github.com/mpiwg-ft/ft-issues/blob/master/slides/2016-03-15-concall.pptx?raw=true)
 
 ## 2015 Telecon Schedule
 
