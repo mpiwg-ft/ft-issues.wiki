@@ -4,6 +4,7 @@ We meet every two weeks on Wednesday at 3:00 PM - 4:00 PM Eastern US time (8:00 
 
 ## 2017 Telecon Notes
 
+* 10/4 - [Notes](2017-10-04)
 * 9/27 - [Notes](2017-09-27)
 * 9/20 - [Face to Face](2017-09-20)
 * 9/13 - [Notes](2017-09-13)
