@@ -1,6 +1,6 @@
 # Fault Tolerance Working Group Wiki
 
-We meet every two weeks on Wednesday at 3:00 PM - 4:00 PM Eastern US time (8:00 PM - 9:00 PM GMT). Call-in details are sent to the working group mailing list. To subscribe to the mailing list, visit this site: http://lists.mpi-forum.org/mailman/listinfo.cgi/mpiwg-ft.
+We meet every two weeks on Wednesday at 12:00 PM - 1:00 PM Eastern US time. Call-in details are sent to the working group mailing list via a calendar invitation. To subscribe to the mailing list, visit this site: https://lists.mpi-forum.org/mailman/listinfo/mpiwg-ft.
 
 ## 2017 Telecon Notes
 
