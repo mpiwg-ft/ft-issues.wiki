@@ -4,6 +4,7 @@ We meet every week on Wednesday at 12:00 PM - 1:00 PM Eastern US time. Call-in d
 
 ## 2017 Telecon Notes
 
+* 12/13 - [Notes](2017-12-13)
 * 12/5 - [Face to Face](2017-12-05)
 * 10/18 - [Notes](2017-10-18)
 * 10/11 - [Notes](2017-10-11)
