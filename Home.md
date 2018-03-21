@@ -50,5 +50,4 @@ We meet every week on Wednesday at 12:00 PM - 1:00 PM Eastern US time. Call-in d
 * Issue [28](https://github.com/mpi-forum/mpi-issues/issues/28): (Non) Catastrophic Errors
 * Issue [20](https://github.com/mpi-forum/mpi-issues/issues/20), [21](https://github.com/mpi-forum/mpi-issues/issues/21), [22](https://github.com/mpi-forum/mpi-issues/issues/22): User Level Failure Mitigation
 * Issue [1](https://github.com/mpi-forum/mpi-issues/issues/1) & [3](https://github.com/mpi-forum/mpi-issues/issues/3): Clarify the scope of abort for `MPI_ERRORS_ARE_FATAL`
-* Issue [28](https://github.com/mpi-forum/mpi-issues/issues/28): Add Catastrophic and Noncatastrophic Error Codes
 * ~~Reworking error handlers~~
