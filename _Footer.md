@@ -1,1 +1,0 @@
-For more history of the working group, see the old wiki page: https://svn.mpi-forum.org/trac/mpi-forum-web/wiki/FaultToleranceWikiPage
