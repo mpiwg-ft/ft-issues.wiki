@@ -12,6 +12,7 @@ We meet every week on Wednesday at 12:00 PM - 1:00 PM Eastern US time. Call-in d
 | April | [Notes - April 11](2018-04-11)   |  |  |  |
 | May | [Notes - May 2](2018-05-02)        | [Notes - May 23](2018-05-23) |  |  |
 | August | [Notes - August 1](2018-08-01)  |
+| December | [F2F WG - Dec 4-5](2018-12-04) | | | |
 
 ## 2017 Telecon Notes
 
