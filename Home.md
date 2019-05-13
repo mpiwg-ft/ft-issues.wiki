@@ -2,6 +2,13 @@
 
 We meet every week on Wednesday at 12:00 PM - 1:00 PM Eastern US time. Call-in details are sent to the working group mailing list via a calendar invitation. To subscribe to the mailing list, visit this site: https://lists.mpi-forum.org/mailman/listinfo/mpiwg-ft.
 
+Note that though there might not be notes here, there are meetings where the meetings are in the form of slides or pull requests. In some cases, there might not be any notes in this wiki.
+
+## 2019 Telecon Notes
+| Month | Meeting |
+| ----- | ------- |
+| May | [Notes - May 13](2019-05-13) |
+
 ## 2018 Telecon Notes
 
 | Month | Meeting | | | |
