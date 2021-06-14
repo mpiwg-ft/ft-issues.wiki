@@ -6,6 +6,12 @@ You can download an ICS file [here](ftwg-meeting.ics).
 
 Note that though there might not be notes here, there are meetings where the meetings are in the form of slides or pull requests. In some cases, there might not be any notes in this wiki.
 
+## 2021 Telecon Notes
+
+| Month | Meeting |
+| ----- | ------- |
+| June | [Notes - June 14](2021-06-14) |
+
 ## 2019 Telecon Notes
 | Month | Meeting |
 | ----- | ------- |
