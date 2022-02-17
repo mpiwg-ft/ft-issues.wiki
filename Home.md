@@ -69,5 +69,5 @@ Note that though there might not be notes here, there are meetings where the mee
 * Interoperability of Fault Tolerance Models
 * Issue [28](https://github.com/mpi-forum/mpi-issues/issues/28): (Non) Catastrophic Errors
 * Issue [20](https://github.com/mpi-forum/mpi-issues/issues/20), [21](https://github.com/mpi-forum/mpi-issues/issues/21), [22](https://github.com/mpi-forum/mpi-issues/issues/22): User Level Failure Mitigation
-* Issue [1](https://github.com/mpi-forum/mpi-issues/issues/1) & [3](https://github.com/mpi-forum/mpi-issues/issues/3): Clarify the scope of abort for `MPI_ERRORS_ARE_FATAL`
+* ~~Issue [1](https://github.com/mpi-forum/mpi-issues/issues/1) & [3](https://github.com/mpi-forum/mpi-issues/issues/3): Clarify the scope of abort for `MPI_ERRORS_ARE_FATAL` (completed)~~
 * ~~Reworking error handlers~~
