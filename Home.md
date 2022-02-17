@@ -6,6 +6,24 @@ You can download an ICS file [here](ftwg-meeting.ics).
 
 Note that though there might not be notes here, there are meetings where the meetings are in the form of slides or pull requests. In some cases, there might not be any notes in this wiki.
 
+## Proposals Under Consideration
+
+* Issue [20](https://github.com/mpi-forum/mpi-issues/issues/20), [21](https://github.com/mpi-forum/mpi-issues/issues/21), [22](https://github.com/mpi-forum/mpi-issues/issues/22): User Level Failure Mitigation (target mpi/5)
+* Reinit (target mpi/5)
+* Interoperability of Fault Tolerance Models
+* Fault Tolerance with Sessions (target mpi/5)
+* Issue [644](https://github.com/mpi-forum/mpi-standard/pull/644): Error Handling in Sessions (target mpi/4.1)
+* ~~Issue [50](https://github.com/mpi-forum/mpi-standard/pull/50): Initial Error Handler (completed mpi/4.0)~~
+* ~~Issue [28](https://github.com/mpi-forum/mpi-issues/issues/28): (Non) Catastrophic Errors (completed mpi/4.0)~~
+* ~~Issue [1](https://github.com/mpi-forum/mpi-issues/issues/1) & [3](https://github.com/mpi-forum/mpi-issues/issues/3): Clarify the scope of abort for `MPI_ERRORS_ARE_FATAL` (completed mpi/4.0)~~
+* ~~Reworking error handlers (completed)~~
+
+## 2022 Telecon Notes
+
+| Month | Meeting |
+| ----- | ------- |
+| June | [Notes - June 14](2021-06-14) |
+
 ## 2021 Telecon Notes
 
 | Month | Meeting |
@@ -62,15 +80,3 @@ Note that though there might not be notes here, there are meetings where the mee
 | March     | [Notes - Mar 15](https://github.com/mpiwg-ft/ft-issues/blob/master/slides/2016-03-15-concall.pptx?raw=true) | | |
 | February  | | | |
 | January   | | | |
-
-## Proposals Under Consideration
-
-* Issue [20](https://github.com/mpi-forum/mpi-issues/issues/20), [21](https://github.com/mpi-forum/mpi-issues/issues/21), [22](https://github.com/mpi-forum/mpi-issues/issues/22): User Level Failure Mitigation (target mpi/5)
-* Reinit (target mpi/5)
-* Interoperability of Fault Tolerance Models
-* Fault Tolerance with Sessions (target mpi/5)
-* Issue [644](https://github.com/mpi-forum/mpi-standard/pull/644): Error Handling in Sessions (target mpi/4.1)
-* ~~Issue [50](https://github.com/mpi-forum/mpi-standard/pull/50): Initial Error Handler (completed mpi/4.0)~~
-* ~~Issue [28](https://github.com/mpi-forum/mpi-issues/issues/28): (Non) Catastrophic Errors (completed mpi/4.0)~~
-* ~~Issue [1](https://github.com/mpi-forum/mpi-issues/issues/1) & [3](https://github.com/mpi-forum/mpi-issues/issues/3): Clarify the scope of abort for `MPI_ERRORS_ARE_FATAL` (completed mpi/4.0)~~
-* ~~Reworking error handlers (completed)~~
