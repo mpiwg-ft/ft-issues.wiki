@@ -22,7 +22,9 @@ Note that though there might not be notes here, there are meetings where the mee
 
 | Month | Meeting |
 | ----- | ------- |
-| June | [Notes - June 14](2021-06-14) |
+| January |  |
+| February | [Notes - Feb 7](2022-02-07) |
+
 
 ## 2021 Telecon Notes
 
