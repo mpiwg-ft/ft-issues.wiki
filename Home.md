@@ -20,13 +20,14 @@ Note that though there might not be notes here, there are meetings where the mee
 
 ## 2022 Telecon Notes
 
-| Month | Meeting |
-| ----- | ------- |
-| January |  |
-| February | [Video - Feb 23](https://www.mpi-forum.org/virtual_meetings/)|
-| March | | 
-| April | [Video - Apr 20](https://youtu.be/GpHWTUG-sT4) |
-| May | [Notes - May 2](2022-05-02) |
+| Month | Meeting |      |
+| ----- | ------- | ---- |
+| January |  | |
+| February | [Video - Feb 23](https://www.mpi-forum.org/virtual_meetings/)| |
+| March | | |
+| April | [Video - Apr 20](https://youtu.be/GpHWTUG-sT4) | |
+| May | [Notes - May 2](2022-05-02) | [MPI Forum Video - May 25](https://youtu.be/Fm67NVh9Eb4?t=6184) [May 26](https://youtu.be/bcVJUsK7m1I?t=829) |
+| June | [Notes - June 13](2022-06-13) | | 
 
 
 ## 2021 Telecon Notes
