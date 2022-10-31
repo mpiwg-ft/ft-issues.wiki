@@ -28,7 +28,10 @@ Note that though there might not be notes here, there are meetings where the mee
 | April | [Video - Apr 20](https://youtu.be/GpHWTUG-sT4) | |
 | May | [Notes - May 2](2022-05-02) | [MPI Forum Video - May 25](https://youtu.be/Fm67NVh9Eb4?t=6184) [May 26](https://youtu.be/bcVJUsK7m1I?t=829) |
 | June | [Notes - June 13](2022-06-13) | [Notes - June 27](2022-06-27) | 
-
+| July | |
+| August | |
+| Sept | Read ULFM-s1 at the MPI Forum meeting |
+| Oct | [Notes - Oct 31](2022-10-31) |
 
 ## 2021 Telecon Notes
 
