@@ -19,7 +19,7 @@ Note that though there might not be notes here, there are meetings where the mee
 * ~~Issue [1](https://github.com/mpi-forum/mpi-issues/issues/1) & [3](https://github.com/mpi-forum/mpi-issues/issues/3): Clarify the scope of abort for `MPI_ERRORS_ARE_FATAL` (completed mpi/4.0)~~
 * ~~Reworking error handlers (completed)~~
 
-Live-feed topics https://github.com/mpi-forum/mpi-issues/issues?q=is%3Aissue+is%3Aopen+label%3Awg-ft
+Topics live feed [wg-ft issues](https://github.com/mpi-forum/mpi-issues/issues?q=is%3Aissue+is%3Aopen+label%3Awg-ft)
 
 ## 2022 Telecon Notes
 
