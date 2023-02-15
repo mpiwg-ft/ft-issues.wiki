@@ -12,11 +12,14 @@ Note that though there might not be notes here, there are meetings where the mee
 * Reinit (target mpi/5)
 * Interoperability of Fault Tolerance Models
 * Fault Tolerance with Sessions (target mpi/5)
-* Issue [644](https://github.com/mpi-forum/mpi-standard/pull/644): Error Handling in Sessions (target mpi/4.1)
+* Issue [588](https://github.com/mpi-forum/mpi-standard/issues/588): Error Handling in Sessions (target mpi/4.1)
+* Issue [283](https://github.com/mpi-forum/mpi-standard/issues/283): Remove user-added error class/codes/strings (target mpi/4.1)
 * ~~Issue [50](https://github.com/mpi-forum/mpi-standard/pull/50): Initial Error Handler (completed mpi/4.0)~~
 * ~~Issue [28](https://github.com/mpi-forum/mpi-issues/issues/28): (Non) Catastrophic Errors (completed mpi/4.0)~~
 * ~~Issue [1](https://github.com/mpi-forum/mpi-issues/issues/1) & [3](https://github.com/mpi-forum/mpi-issues/issues/3): Clarify the scope of abort for `MPI_ERRORS_ARE_FATAL` (completed mpi/4.0)~~
 * ~~Reworking error handlers (completed)~~
+
+Live-feed topics https://github.com/mpi-forum/mpi-issues/issues?q=is%3Aissue+is%3Aopen+label%3Awg-ft
 
 ## 2022 Telecon Notes
 
