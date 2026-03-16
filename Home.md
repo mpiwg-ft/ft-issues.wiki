@@ -6,6 +6,10 @@ You can download an ICS file [here](ftwg-meeting.ics).
 
 Note that though there might not be notes here, there are meetings where the meetings are in the form of slides or pull requests. In some cases, there might not be any notes in this wiki.
 
+## Meeting Information
+
+Meeting details and recordings (2026 and later) are available at https://github.com/mpiwg-ft/mpi-standard/wiki/Fault-Tolerance-Meeting-Information.
+
 ## Proposals Under Consideration
 
 * Issue [20](https://github.com/mpi-forum/mpi-issues/issues/20), [21](https://github.com/mpi-forum/mpi-issues/issues/21), [22](https://github.com/mpi-forum/mpi-issues/issues/22): User Level Failure Mitigation (target mpi/5)
